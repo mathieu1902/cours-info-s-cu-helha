@@ -19,7 +19,7 @@
         <mxCell id="Sq5qfp0JZNv0ebQzO9OD-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="pourquoi organiser ses fichiers" vertex="1">
           <mxGeometry height="160" width="280" x="260" y="360" as="geometry" />
         </mxCell>
-        <mxCell id="Sq5qfp0JZNv0ebQzO9OD-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="sous forme de fichier" vertex="1">
+        <mxCell id="Sq5qfp0JZNv0ebQzO9OD-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="NON, il pourrais s&#39;agir d&#39;une personnne ce faisant&lt;div&gt;passé pour la secrétaire afin de voler&amp;nbsp;&lt;/div&gt;&lt;div&gt;mon mots de passe&amp;nbsp;&amp;nbsp;&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="547" y="190" as="geometry" />
         </mxCell>
         <mxCell id="Sq5qfp0JZNv0ebQzO9OD-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="quel format de fichier utiliser pour&lt;div&gt;partager un document non modifiable&lt;/div&gt;" vertex="1">
@@ -85,7 +85,7 @@
         <mxCell id="vS2w5PNDMNK5V6ipegOa-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=#006EAF;strokeWidth=10;" value="faux.&lt;div&gt;exemple: google sheet, libreoffice calc, ...&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="1310" y="1190" as="geometry" />
         </mxCell>
-        <mxCell id="vS2w5PNDMNK5V6ipegOa-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=#006EAF;strokeWidth=10;" value="excel est le seul tableur qui existe?" vertex="1">
+        <mxCell id="vS2w5PNDMNK5V6ipegOa-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=#006EAF;strokeWidth=10;" value="&lt;div&gt;vrai ou faux:&lt;/div&gt;excel est le seul tableur qui existe?" vertex="1">
           <mxGeometry height="160" width="280" x="1020" y="1190" as="geometry" />
         </mxCell>
       </root>
