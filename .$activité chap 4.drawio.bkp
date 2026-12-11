@@ -1,25 +1,25 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="UEUcciSR6x3biOFi_E1a">
-    <mxGraphModel dx="1241" dy="754" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="858" dy="522" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="Q1zJ_swlmYyl3Smh0Km3-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="puis-je faire confiance a un mail du secrétaria de l&#39;école me demandans de confirmé mon&lt;div&gt;mots de passe ?&lt;/div&gt;" vertex="1">
+        <mxCell id="Q1zJ_swlmYyl3Smh0Km3-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="puis-je faire confiance a un mail du secrétaria de l&#39;école me demandans de confirmé mon&lt;div&gt;mots de passe au plus vite ?&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="240" y="210" as="geometry" />
         </mxCell>
-        <mxCell id="Q1zJ_swlmYyl3Smh0Km3-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="NON, il pourrais s&#39;agir d&#39;une personnne ce faisant passé pour la secrétaire pour me voler&lt;div&gt;mon mots de passe&lt;/div&gt;" vertex="1">
+        <mxCell id="Q1zJ_swlmYyl3Smh0Km3-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="NON, il pourrait s&#39;agir d&#39;une personnne ce faisant passé pour le secrétaria pour me voler&lt;div&gt;mon mots de passe&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="530" y="210" as="geometry" />
         </mxCell>
-        <mxCell id="Q1zJ_swlmYyl3Smh0Km3-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="souvent pour lui soutiré de l&#39;argent ou lui vollé des information personnelle." vertex="1">
+        <mxCell id="Q1zJ_swlmYyl3Smh0Km3-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="pour lui soutiré de l&#39;argent,&amp;nbsp;&lt;div&gt;usurpé son identité, ...&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="530" y="380" as="geometry" />
         </mxCell>
-        <mxCell id="Q1zJ_swlmYyl3Smh0Km3-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="pourquoi quelqu&#39;un voudrai arnaqué une autre ?" vertex="1">
+        <mxCell id="Q1zJ_swlmYyl3Smh0Km3-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="pourquoi une personne voudrait&lt;div&gt;en arnaqué une autre ?&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="240" y="380" as="geometry" />
         </mxCell>
-        <mxCell id="PyHZDUEhdaty6rC_iUKu-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="en vérifiant sur un site officiel&lt;div&gt;en appellant la personne qui envoie le mail&lt;/div&gt;&lt;div&gt;pour lui demandé confirmation&lt;/div&gt;" vertex="1">
+        <mxCell id="PyHZDUEhdaty6rC_iUKu-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="- en vérifiant sur un site officiel.&lt;div&gt;- en appellant la personne qui envoie le mail&lt;/div&gt;&lt;div&gt;pour lui demandé confirmation&lt;/div&gt;&lt;div&gt;- ...&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="530" y="550" as="geometry" />
         </mxCell>
-        <mxCell id="PyHZDUEhdaty6rC_iUKu-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="comment confirmé qu&#39;une information&lt;div&gt;reçu par mail est vrai ?&lt;/div&gt;" vertex="1">
+        <mxCell id="PyHZDUEhdaty6rC_iUKu-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="comment vérifier qu&#39;une information&lt;div&gt;reçu par mail est vrai ?&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="240" y="550" as="geometry" />
         </mxCell>
         <mxCell id="PyHZDUEhdaty6rC_iUKu-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="comment trouver un logiciel sûr ?" vertex="1">
@@ -34,38 +34,68 @@
         <mxCell id="PyHZDUEhdaty6rC_iUKu-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="on essaye de changer de mot de passe" vertex="1">
           <mxGeometry height="160" width="280" x="530" y="890" as="geometry" />
         </mxCell>
-        <mxCell id="PyHZDUEhdaty6rC_iUKu-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="les outils de sécurité sont-ils le meilleur&amp;nbsp;&lt;div&gt;moyen de proteger un appareil&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;&amp;nbsp;?&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="PyHZDUEhdaty6rC_iUKu-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="les outils de sécurité sont-ils le meilleur&amp;nbsp;&lt;div&gt;moyen de protéger un appareil&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;&amp;nbsp;?&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="240" y="1060" as="geometry" />
         </mxCell>
-        <mxCell id="PyHZDUEhdaty6rC_iUKu-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="quel est la premiere chose a faire quand on ce&lt;div&gt;fait pirater un compte ?&lt;/div&gt;" vertex="1">
+        <mxCell id="PyHZDUEhdaty6rC_iUKu-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="quel est la premiere chose à faire quand on ce&lt;div&gt;fait pirater un compte ?&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="240" y="890" as="geometry" />
         </mxCell>
-        <mxCell id="PyHZDUEhdaty6rC_iUKu-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="utilisé le même mot de passe partout ne mets&amp;nbsp;&lt;div&gt;pas la sécurité des comptes en danger ?&lt;/div&gt;" vertex="1">
+        <mxCell id="PyHZDUEhdaty6rC_iUKu-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="utilisé le même mot de passe partout ne mets&amp;nbsp;&lt;div&gt;pas en danger&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;&amp;nbsp;mes comptes&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;&amp;nbsp;?&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="240" y="1400" as="geometry" />
         </mxCell>
-        <mxCell id="PyHZDUEhdaty6rC_iUKu-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="mettre un logiciel a jour aide à&lt;div&gt;protéger son appereil&lt;/div&gt;" vertex="1">
+        <mxCell id="PyHZDUEhdaty6rC_iUKu-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="mettre un logiciel à jour aide à&lt;div&gt;protéger son appereil&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="240" y="1230" as="geometry" />
         </mxCell>
-        <mxCell id="PyHZDUEhdaty6rC_iUKu-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="FAUX, c&#39;est très dangereux !&lt;div&gt;un hackeur pourrais accéder a tout tes comptes&lt;/div&gt;&lt;div&gt;&amp;nbsp;si il découvre ton mot de passe&lt;/div&gt;" vertex="1">
+        <mxCell id="PyHZDUEhdaty6rC_iUKu-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="FAUX, c&#39;est très dangereux !&lt;div&gt;un hackeur pourrait accéder à tout tes comptes&lt;/div&gt;&lt;div&gt;&amp;nbsp;si il découvre ton mot de passe&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="530" y="1400" as="geometry" />
         </mxCell>
-        <mxCell id="PyHZDUEhdaty6rC_iUKu-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="oui, les mise a jour servent parfoios a&amp;nbsp;&lt;div&gt;corrigé une faille de sécurité&lt;/div&gt;" vertex="1">
+        <mxCell id="PyHZDUEhdaty6rC_iUKu-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="oui, les mises à jour servent parfois à&amp;nbsp;&lt;div&gt;corriger une faille de sécurité&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="530" y="1230" as="geometry" />
         </mxCell>
         <mxCell id="PyHZDUEhdaty6rC_iUKu-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="premiere secondaire" vertex="1">
           <mxGeometry height="160" width="280" x="390" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="PyHZDUEhdaty6rC_iUKu-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="utilisé le même mot de passe partout ne mets&amp;nbsp;&lt;div&gt;pas la sécurité des comptes en danger&lt;/div&gt;" vertex="1">
+        <mxCell id="PyHZDUEhdaty6rC_iUKu-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="non, elle consiste généralement a recevoir&lt;div&gt;&amp;nbsp;un code unique par mail, SMS, ... qu&#39;il faut&amp;nbsp;&lt;/div&gt;&lt;div&gt;rentrer&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;lors de la connexion à un compte&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="530" y="1740" as="geometry" />
         </mxCell>
-        <mxCell id="PyHZDUEhdaty6rC_iUKu-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="faux. un gestionnaire de mot de passe&lt;div&gt;&amp;nbsp;stock les mots de passe et permet de&lt;/div&gt;&lt;div&gt;&amp;nbsp;les rentrer automatiquement lors d&#39;une&lt;div&gt;&amp;nbsp;connexion a un compte&lt;/div&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="PyHZDUEhdaty6rC_iUKu-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="faux. un gestionnaire de mot de passe&lt;div&gt;&amp;nbsp;stock les mots de passe ET permet de&lt;/div&gt;&lt;div&gt;&amp;nbsp;les rentrer automatiquement lors d&#39;une&lt;div&gt;&amp;nbsp;connexion à un compte&lt;/div&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="530" y="1570" as="geometry" />
         </mxCell>
-        <mxCell id="PyHZDUEhdaty6rC_iUKu-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="utilisé le même mot de passe partout ne mets&amp;nbsp;&lt;div&gt;pas la sécurité des comptes en danger&lt;/div&gt;" vertex="1">
+        <mxCell id="PyHZDUEhdaty6rC_iUKu-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="l&#39;autentification à double facteur consiste-t-elle&amp;nbsp;&lt;div&gt;à créer un deuxieme mots de passe pour ce connecter ?&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="240" y="1740" as="geometry" />
         </mxCell>
-        <mxCell id="PyHZDUEhdaty6rC_iUKu-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="un gestionnaire de mot de passe est un moyen sur&amp;nbsp;&lt;div&gt;de stocker ses pmot de passe mais complique leur encodage ?&lt;/div&gt;" vertex="1">
+        <mxCell id="PyHZDUEhdaty6rC_iUKu-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="un gestionnaire de mot de passe est un moyen sûr&amp;nbsp;&lt;div&gt;de stocker ses mots de passe mais complique leur encodage ?&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="280" x="240" y="1570" as="geometry" />
+        </mxCell>
+        <mxCell id="NNUBo97YwD8WFm76XEIY-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="oui, mais pas tous le temps.&lt;div&gt;si on utilise un compte sur ce site,&amp;nbsp;&lt;/div&gt;&lt;div&gt;il n&#39;a pas besoin de cookies pour sauvegarder&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="280" x="1130" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="NNUBo97YwD8WFm76XEIY-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="non, ils sont optionel et peuvent donc etre activé/désactiver a tout moment" vertex="1">
+          <mxGeometry height="160" width="280" x="1130" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="NNUBo97YwD8WFm76XEIY-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="les cookies publicitaire sont-il obligatoire ?" vertex="1">
+          <mxGeometry height="160" width="280" x="840" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="NNUBo97YwD8WFm76XEIY-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="les sites marchants en ligne utilisent-ils&amp;nbsp;&lt;div&gt;des cookies&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;pour sauvegarder&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;notre panier d&#39;achat&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;après avoir quitter le site ?&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="280" x="840" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="NNUBo97YwD8WFm76XEIY-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="nos information numérique peuvent-elle&lt;div&gt;nous mettre en danger&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="280" x="840" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="NNUBo97YwD8WFm76XEIY-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="quel est l&#39;une des questions à se poser avant de&lt;div&gt;&amp;nbsp;partager des informations personelles ?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="280" x="840" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="NNUBo97YwD8WFm76XEIY-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="sur un appareil partager, suffit-il d&#39;éteindre&lt;div&gt;l&#39;appereil pour déconnecter son compte ?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="280" x="840" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="NNUBo97YwD8WFm76XEIY-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="oui, une personne mal intentionné pourrais nous faire du chantage, retrouvé notre adresse, ..." vertex="1">
+          <mxGeometry height="160" width="280" x="1130" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="NNUBo97YwD8WFm76XEIY-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="est-ce utile ?&lt;div&gt;qui peut y accéder ?&lt;/div&gt;&lt;div&gt;y a-t-il une manière moins intrusive possible ?&lt;/div&gt;&lt;div&gt;....&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="280" x="1130" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="NNUBo97YwD8WFm76XEIY-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#1BA1E2,#FFFFFF);fontColor=#ffffff;strokeColor=light-dark(#006EAF,#66CC00);strokeWidth=10;" value="non, il vaut toujours mieux ce déconnecter manuellement avant d&#39;éteindre pour être sûr&lt;div&gt;&amp;nbsp;de ne plus être connecter&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="280" x="1130" y="210" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
